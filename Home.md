@@ -13,4 +13,5 @@ Welcome to the logistics wiki!
 
 
 ### 인프라 설계서   
-https://github.com/6Labb/logistics/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EB%8F%84   
+  
+![infra drawio](https://github.com/user-attachments/assets/732f0e33-ef7c-4d8e-a43c-78e83d02c7be)
