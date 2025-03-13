@@ -8,8 +8,10 @@ Welcome to the logistics wiki!
 🔗 Base URL : https://www.notion.so/teamsparta/1b32dc3ef51480259157e704760c30c2?p=1b32dc3ef514816283c5d13bcf54cc5b&pm=s
 
 ### ERD 명세서   
-🔗 Base URL : https://www.erdcloud.com/d/7tbCRAue3wtQD55HX
-![Copy of Copy of logistics (2)](https://github.com/user-attachments/assets/de732dae-eab7-4ffb-80a6-a4cc81910e39)
+🔗 Base URL : URL : https://www.erdcloud.com/d/7tbCRAue3wtQD55HX   
+![logistics_system](https://github.com/user-attachments/assets/2a50004f-dfb5-47df-94f1-de2c65178248)
+
+
 
 
 ### 인프라 설계서   
