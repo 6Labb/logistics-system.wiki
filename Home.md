@@ -9,7 +9,7 @@ Welcome to the logistics wiki!
 
 ### ERD 명세서   
 🔗 Base URL : URL : https://www.erdcloud.com/d/7tbCRAue3wtQD55HX   
-![logistics_system](https://github.com/user-attachments/assets/2a50004f-dfb5-47df-94f1-de2c65178248)
+![logistics_system (1)](https://github.com/user-attachments/assets/5bc8ce7f-5906-40e1-83ad-7726bc0014ff)
 
 
 
