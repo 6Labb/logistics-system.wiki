@@ -25,7 +25,7 @@
 
 ### ✅ 해결 방법
 
-튜터님의 조언을 바탕으로, 우리는 다음과 같은 방식으로 구조를 개선함:
+우리는 다음과 같은 방식으로 구조를 개선함:
 
 #### 1. **FeignClient 응답은 반드시 별도의 외부 전용 DTO(`ExternalUserResponseDto`, `ExternalOrderResponse` 등)로 받기**
 
